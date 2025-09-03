@@ -21,7 +21,7 @@ typedef UINT32   uint32_t;
 typedef UINT64   uint64_t;
 typedef UINTN    uintptr_t;
 typedef UINTN    size_t;
-typedef BOOLEAN  bool;
+// typedef BOOLEAN  bool;
 
 #define true   (1 == 1)
 #define false  (1 == 0)
